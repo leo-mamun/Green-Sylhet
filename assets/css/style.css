@@ -1,0 +1,169 @@
+/**
+ * style.css
+ * Purpose: Custom styles for Green Sylhet
+ * Location: assets/css/style.css
+ */
+
+:root {
+    --forest: #1b5e20;
+    --forest-light: #2e7d32;
+    --forest-dark: #0d3d12;
+    --leaf: #66bb6a;
+    --cream: #f1f8e9;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: var(--cream);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: 'Playfair Display', serif;
+}
+
+.bg-forest {
+    background-color: var(--forest) !important;
+}
+
+.text-forest {
+    color: var(--forest) !important;
+}
+
+/* Hero section */
+.hero-section {
+    background: linear-gradient(135deg, var(--forest-dark), var(--forest-light));
+    color: white;
+    padding: 80px 0;
+}
+
+.hero-section .btn-light {
+    font-weight: 600;
+}
+
+/* Stat cards */
+.stat-card {
+    border: none;
+    border-radius: 12px;
+    transition: transform 0.2s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+/* Sidebar */
+.sidebar .nav-link {
+    color: rgba(255,255,255,0.85);
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin: 2px 8px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background: rgba(255,255,255,0.15);
+    color: #fff;
+}
+
+/* Tree cards */
+.tree-card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+}
+
+.tree-card:hover {
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.tree-card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* Auth pages */
+.auth-wrapper {
+    min-height: calc(100vh - 200px);
+    display: flex;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.auth-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+/* Password strength */
+.strength-bar {
+    height: 6px;
+    border-radius: 3px;
+    transition: all 0.3s;
+}
+
+/* Timeline */
+.timeline-item {
+    border-left: 3px solid var(--leaf);
+    padding-left: 16px;
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background: var(--forest);
+    border-radius: 50%;
+    position: absolute;
+    left: -7px;
+    top: 4px;
+}
+
+/* Image preview */
+.img-preview {
+    max-width: 120px;
+    max-height: 120px;
+    border-radius: 8px;
+    object-fit: cover;
+    display: none;
+}
+
+.img-preview.show {
+    display: block;
+}
+
+/* Welcome banner */
+.welcome-banner {
+    background: linear-gradient(135deg, var(--forest), var(--forest-light));
+    color: white;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+/* Footer */
+.footer {
+    margin-top: auto;
+}
+
+/* Responsive sidebar */
+@media (max-width: 991px) {
+    .sidebar {
+        min-height: auto !important;
+    }
+}
